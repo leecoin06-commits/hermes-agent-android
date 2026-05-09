@@ -1,0 +1,11 @@
+--- pyproject.toml.orig  2026-05-09 14:00:00.000000000 +0300
++++ pyproject.toml       2026-05-09 14:00:00.000000000 +0300
+@@ -47,7 +47,7 @@
+   "python-dotenv>=1.2.1,<2",
+   "PyJWT[crypto]>=2.12.0,<3",
+   "pyyaml>=6.0.2,<7",
+-  "psutil>=5.9.0,<8",
++  # "psutil>=5.9.0,<8",  # Provided by Termux system package (python-psutil)
+   "ptyprocess>=0.7.0,<1",
+   "qrcode>=7.0,<8",
+   "requests>=2.33.0,<3",
