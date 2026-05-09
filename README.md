@@ -1,7 +1,7 @@
 # ⚕ Hermes Agent on Android
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Platform: Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://github.com/YOUR_USER/hermes-agent-android)
+[![Platform: Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://github.com/leecoin06-commits/hermes-agent-android)
 [![Termux](https://img.shields.io/badge/Termux-Required-brightgreen)](https://termux.dev/)
 
 **Run the [Hermes Agent](https://github.com/NousResearch/hermes-agent) — a self-improving AI agent by [Nous Research](https://nousresearch.com) — directly on your Android phone via Termux.**
@@ -30,7 +30,7 @@ Now it runs on your phone. Not tied to a laptop or VPS.
 Make sure you have [Termux](https://f-droid.org/packages/com.termux/) installed from F-Droid, then run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USER/hermes-agent-android/main/install-android.sh | bash
+curl -fsSL https://raw.githubusercontent.com/leecoin06-commits/hermes-agent-android/main/install-android.sh | bash
 ```
 
 This single command will:

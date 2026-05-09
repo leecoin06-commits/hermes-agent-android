@@ -228,7 +228,7 @@ pkg autoclean
    pip --version
    rustc --version
    ```
-3. Open an issue: https://github.com/YOUR_USER/hermes-agent-android/issues
+3. Open an issue: https://github.com/leecoin06-commits/hermes-agent-android/issues
 
 Include:
 - Your Android version

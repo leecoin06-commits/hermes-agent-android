@@ -5,7 +5,7 @@
 # Installs Hermes Agent on Android via Termux with all required patches.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/YOUR_USER/hermes-agent-android/main/install-android.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/leecoin06-commits/hermes-agent-android/main/install-android.sh | bash
 #
 # Or locally:
 #   bash install-android.sh
@@ -139,5 +139,5 @@ echo -e "  2. Run ${CYAN}hermes model${NC} to choose your LLM provider"
 echo -e "  3. Run ${CYAN}hermes${NC} to start chatting via CLI"
 echo -e "  4. Run ${CYAN}hermes gateway setup${NC} to configure Telegram"
 echo ""
-echo -e "  ${BOLD}Docs:${NC} https://github.com/YOUR_USER/hermes-agent-android"
+echo -e "  ${BOLD}Docs:${NC} https://github.com/leecoin06-commits/hermes-agent-android"
 echo ""

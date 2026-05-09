@@ -1,7 +1,7 @@
 # ⚕ هيرميس على أندرويد
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Platform: Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://github.com/YOUR_USER/hermes-agent-android)
+[![Platform: Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://github.com/leecoin06-commits/hermes-agent-android)
 [![Termux](https://img.shields.io/badge/Termux-مطلوب-brightgreen)](https://termux.dev/)
 
 **شغّل وكيل [هيرميس](https://github.com/NousResearch/hermes-agent) الذكي — الوكيل ذاتي التطوير من [Nous Research](https://nousresearch.com) — مباشرةً على هاتفك الأندرويد عبر Termux.**
@@ -30,7 +30,7 @@
 تأكد من تثبيت [Termux](https://f-droid.org/packages/com.termux/) من F-Droid، ثم نفّذ:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USER/hermes-agent-android/main/install-android.sh | bash
+curl -fsSL https://raw.githubusercontent.com/leecoin06-commits/hermes-agent-android/main/install-android.sh | bash
 ```
 
 هذا الأمر الواحد سيقوم بـ:
